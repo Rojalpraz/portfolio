@@ -13,9 +13,9 @@ function Hero() {
               Hi, I am Rojal Prajapati
             </h1>
             <span className="text-white text-base md:text-xl opacity-0 animate-[fadeIn_1s_ease-in_1.5s_forwards] ">
-              A passionate front-end developer creating responsive,
-              user-friendly, and interactive websites. Explore my portfolio to
-              see my work.
+              A full-stack developer building fast, type-safe REST APIs and
+              responsive web apps with FastAPI, Python, PostgreSQL, and React.
+              Explore my portfolio to see my work.
             </span>
           </div>
           <div className="inline-flex gap-6 pt-6 opacity-0 animate-[fadeIn_1s_ease-in_1.5s_forwards]">

@@ -52,9 +52,7 @@ function Aboutme() {
                 <span className="text-violet-300 font-semibold">
                   Rojal Prajapati
                 </span>
-                , a dedicated BSc. CSIT student at Tribhuwan University with a
-                passion for front-end development, modern technology, and
-                exploring Artificial Intelligence/Machine Learning.
+                ,a dedicated BSc. CSIT student currently learning backend development with Python, FastAPI, and PostgreSQL as I work toward the AI Engineering path. Right now, my focus is on strong software engineering fundamentals—building type-safe REST APIs, working with relational databases, to build the foundation needed for AI systems.
               </p>
             </div>
 
@@ -89,11 +87,11 @@ function Aboutme() {
               </h2>
 
               <div className="space-y-3">
-                <div className="flex  justify-center lg:justify-start gap-3">
-                  <span className=" bg-gradient-to-r from-zinc-800/20 to-zinc-950/20 text-purple-300 px-6 py-3 rounded-full border border-purple-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                <div className="flex flex-wrap justify-center lg:justify-start gap-3">
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-950/20 text-purple-300 px-6 py-3 rounded-full border border-purple-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
                     HTML5
                   </span>
-                  <span className=" bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
                     CSS
                   </span>
                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-purple-300 px-6 py-3 rounded-full border border-purple-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
@@ -101,12 +99,42 @@ function Aboutme() {
                   </span>
                 </div>
 
-                <div className="flex  justify-center lg:justify-start gap-3">
+                <div className="flex flex-wrap justify-center lg:justify-start gap-3">
                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
                     Tailwind CSS
                   </span>
-                  <span className=" bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-purple-300 px-6 py-3 rounded-full border border-violet-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-purple-300 px-6 py-3 rounded-full border border-violet-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
                     React.Js
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap justify-center lg:justify-start gap-3">
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    FastAPI
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    Pydantic
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-purple-300 px-6 py-3 rounded-full border border-purple-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    PostgreSQL
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    SQLAlchemy
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    JWT Authentication
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap justify-center lg:justify-start gap-3">
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    Neon
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-purple-300 px-6 py-3 rounded-full border border-purple-400/40 hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    Render
+                  </span>
+                  <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-6 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default font-medium">
+                    Vercel
                   </span>
                 </div>
               </div>

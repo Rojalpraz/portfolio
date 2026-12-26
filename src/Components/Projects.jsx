@@ -120,6 +120,53 @@ to add and remove movies, featuring a clean and responsive interface.
               </div>
             
             </div></div>
+          <div className=" backdrop-blur-sm p-8 rounded-3xl border border-gray-700/50 shadow-xl hover:shadow-violet-500/20 transition-all duration-300 flex flex-col">
+          <div className="flex flex-col gap-3 flex-grow">
+              <h1 className="font-medium text-white text-2xl">
+                TaskFlow
+              </h1>
+              <p className="text-gray-400 text-sm py-2">
+                Trello-style task management app with JWT user authentication,
+                persistent Kanban card movement, relational schema migrations
+                via Alembic, and a decoupled React frontend.
+              </p>
+              <div className="flex flex-col gap-5 mt-auto">
+              <div className="flex items-center gap-2 flex-wrap">
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    FastAPI
+                  </span>
+                 <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    PostgreSQL (Neon)
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    SQLAlchemy
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    Alembic
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    JWT Auth
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    React
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    Render
+                  </span>
+                   <span className="bg-gradient-to-r from-zinc-800/20 to-zinc-900/20 text-sky-300 px-2 py-3 rounded-full border border-blue-400/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 cursor-default text-xs">
+                    Vercel
+                  </span>
+              </div>
+              <a
+                href="https://task-manage-taupe.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-violet-300 flex text-sm items-center gap-2 hover:text-purple-500"
+              >
+                Live Demo <MoveRight size={18} />
+              </a>
+              </div>
+            </div></div>
         </div>
       </div>
     </section>
