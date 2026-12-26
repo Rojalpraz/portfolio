@@ -23,12 +23,6 @@ function Hero() {
               View My Projects
             </button>
             </a>
-            <a href="/CV.pdf" download="CV.pdf">
-         
-              <button className="bg-white rounded-2xl  md:rounded-3xl py-3 px-5 md:py-4 md:px-7 ">
-                My Resume
-              </button>
-            </a>
           </div>
         </div>
       </div>

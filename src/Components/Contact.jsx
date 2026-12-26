@@ -1,5 +1,5 @@
 import React from 'react'
-import { Mail, Phone, Github, Linkedin, Instagram } from 'lucide-react'
+import { Mail, Phone, Github, Linkedin } from 'lucide-react'
 import { useState, useEffect } from 'react';
 function Contact() {
    const [isVisible, setIsVisible] = useState(false);
@@ -67,14 +67,6 @@ function Contact() {
               className='p-4  rounded-full   border border-violet-400 hover:border-zinc-600 hover:scale-110'
             >
               <Linkedin className='w-7 h-7 text-blue-400' />
-            </a>
-            
-            <a 
-              href='https://www.instagram.com/rojal_praz/' 
-              
-              className='p-4  rounded-full   border border-violet-400 hover:border-zinc-600 hover:scale-110'
-            >
-              <Instagram className='w-7 h-7 text-pink-400' />
             </a>
           </div>
         </div>
