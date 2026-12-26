@@ -72,7 +72,7 @@ function Projects() {
                   </span>
               </div>
               <a
-                href="https://task-manage-taupe.vercel.app"
+                href="https://task-manage-taupe.vercel.app/login"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-violet-300 flex text-sm items-center gap-2 hover:text-purple-500"
